@@ -1,0 +1,10 @@
+# Local preview output
+server.log
+server.err
+
+# One-off working files
+portfolio-pdf-extract.txt
+public/*-check.png
+
+# Client source documents kept locally, not deployed
+source-documents/
